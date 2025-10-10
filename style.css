@@ -1,0 +1,42 @@
+body {
+    background-color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(204, 206, 218);
+}
+
+hr {
+    margin: 0;
+    padding: 0;
+}
+
+.navbar {
+    background-color: rgb(42, 41, 41);
+    padding: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+}
+
+.navbar a:hover {
+    font-weight: bold;
+    
+}
+
+.navbar .login-button {
+    font-weight: bold;
+    border-radius: 1em;
+    background-color: rgb(121, 216, 226);
+    border: 2px solid rgb(72, 70, 116);
+}
+
+.navbar .login-button:hover {
+    background-color: white;
+    color: black;
+
+}
+
